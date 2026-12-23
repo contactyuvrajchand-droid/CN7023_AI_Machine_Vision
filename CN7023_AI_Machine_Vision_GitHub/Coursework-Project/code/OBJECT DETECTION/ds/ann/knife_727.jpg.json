@@ -1,0 +1,58 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 720,
+        "width": 1280
+    },
+    "objects": [
+        {
+            "id": 75269635,
+            "classId": 6488260,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2023-10-18T15:42:48.637Z",
+            "updatedAt": "2023-10-18T15:42:48.637Z",
+            "tags": [],
+            "classTitle": "knife",
+            "points": {
+                "exterior": [
+                    [
+                        283,
+                        243
+                    ],
+                    [
+                        449,
+                        592
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 75269634,
+            "classId": 6488260,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2023-10-18T15:42:48.637Z",
+            "updatedAt": "2023-10-18T15:42:48.637Z",
+            "tags": [],
+            "classTitle": "knife",
+            "points": {
+                "exterior": [
+                    [
+                        564,
+                        278
+                    ],
+                    [
+                        693,
+                        637
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

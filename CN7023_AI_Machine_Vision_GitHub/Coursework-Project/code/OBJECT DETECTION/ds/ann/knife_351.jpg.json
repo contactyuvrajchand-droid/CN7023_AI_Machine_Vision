@@ -1,0 +1,34 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 1004,
+        "width": 1498
+    },
+    "objects": [
+        {
+            "id": 75269198,
+            "classId": 6488260,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2023-10-18T15:41:50.522Z",
+            "updatedAt": "2023-10-18T15:41:50.522Z",
+            "tags": [],
+            "classTitle": "knife",
+            "points": {
+                "exterior": [
+                    [
+                        155,
+                        94
+                    ],
+                    [
+                        982,
+                        590
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

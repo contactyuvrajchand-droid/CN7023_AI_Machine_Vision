@@ -1,0 +1,20 @@
+# MATLAB generated files and temporary outputs
+*.asv
+*.m~
+*.mat
+*.mex*
+slprj/
+codegen/
+*.slxc
+
+# Large datasets and extracted data (keep outside Git or use Git LFS)
+dataset/
+datasets/
+data/raw/
+*.zip
+*.7z
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/

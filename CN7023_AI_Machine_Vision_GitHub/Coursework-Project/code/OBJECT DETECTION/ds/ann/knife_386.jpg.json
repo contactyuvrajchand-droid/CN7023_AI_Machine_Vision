@@ -1,0 +1,154 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 467,
+        "width": 701
+    },
+    "objects": [
+        {
+            "id": 75269234,
+            "classId": 6488260,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2023-10-18T15:41:54.147Z",
+            "updatedAt": "2023-10-18T15:41:54.147Z",
+            "tags": [],
+            "classTitle": "knife",
+            "points": {
+                "exterior": [
+                    [
+                        18,
+                        165
+                    ],
+                    [
+                        102,
+                        313
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 75269233,
+            "classId": 6488260,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2023-10-18T15:41:54.146Z",
+            "updatedAt": "2023-10-18T15:41:54.146Z",
+            "tags": [],
+            "classTitle": "knife",
+            "points": {
+                "exterior": [
+                    [
+                        135,
+                        115
+                    ],
+                    [
+                        188,
+                        284
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 75269232,
+            "classId": 6488260,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2023-10-18T15:41:54.146Z",
+            "updatedAt": "2023-10-18T15:41:54.146Z",
+            "tags": [],
+            "classTitle": "knife",
+            "points": {
+                "exterior": [
+                    [
+                        233,
+                        116
+                    ],
+                    [
+                        274,
+                        270
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 75269231,
+            "classId": 6488260,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2023-10-18T15:41:54.145Z",
+            "updatedAt": "2023-10-18T15:41:54.145Z",
+            "tags": [],
+            "classTitle": "knife",
+            "points": {
+                "exterior": [
+                    [
+                        305,
+                        121
+                    ],
+                    [
+                        343,
+                        260
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 75269230,
+            "classId": 6488260,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2023-10-18T15:41:54.144Z",
+            "updatedAt": "2023-10-18T15:41:54.144Z",
+            "tags": [],
+            "classTitle": "knife",
+            "points": {
+                "exterior": [
+                    [
+                        402,
+                        52
+                    ],
+                    [
+                        465,
+                        238
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 75269229,
+            "classId": 6488260,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2023-10-18T15:41:54.144Z",
+            "updatedAt": "2023-10-18T15:41:54.144Z",
+            "tags": [],
+            "classTitle": "knife",
+            "points": {
+                "exterior": [
+                    [
+                        487,
+                        137
+                    ],
+                    [
+                        537,
+                        271
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

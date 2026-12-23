@@ -1,0 +1,82 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 270,
+        "width": 440
+    },
+    "objects": [
+        {
+            "id": 75269311,
+            "classId": 6488260,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2023-10-18T15:42:01.443Z",
+            "updatedAt": "2023-10-18T15:42:01.443Z",
+            "tags": [],
+            "classTitle": "knife",
+            "points": {
+                "exterior": [
+                    [
+                        148,
+                        1
+                    ],
+                    [
+                        269,
+                        73
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 75269310,
+            "classId": 6488260,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2023-10-18T15:42:01.443Z",
+            "updatedAt": "2023-10-18T15:42:01.443Z",
+            "tags": [],
+            "classTitle": "knife",
+            "points": {
+                "exterior": [
+                    [
+                        215,
+                        46
+                    ],
+                    [
+                        345,
+                        123
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 75269309,
+            "classId": 6488260,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2023-10-18T15:42:01.442Z",
+            "updatedAt": "2023-10-18T15:42:01.442Z",
+            "tags": [],
+            "classTitle": "knife",
+            "points": {
+                "exterior": [
+                    [
+                        289,
+                        101
+                    ],
+                    [
+                        415,
+                        189
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}
