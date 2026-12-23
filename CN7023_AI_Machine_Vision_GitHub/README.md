@@ -221,4 +221,4 @@ If the dataset or trained model files are too large for GitHub, keep them outsid
 
 ## Repository note
 
-This repository is a learning portfolio assembled from the lab PDFs, course-completion certificates and submitted coursework report provided for this collection. Descriptions above summarise those materials; the source code for the large knife-detection project is to be added separately by the repository owner.
+This repository is a learning portfolio assembled from the lab PDFs, course-completion certificates and submitted coursework report provided for this collection. Descriptions above summarise those materials; the source code for the large knife-detection project is also here.
